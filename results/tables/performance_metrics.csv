@@ -1,0 +1,4 @@
+fund,annualized_return,annualized_volatility,sharpe_ratio,max_drawdown,growth_of_1,observations,method,estimation_window_days,rebalance_frequency,first_live_date,last_live_date,periods_per_year,risk_free_rate,tilt_strength
+Combined Equal Weight,0.14979185312494026,0.21251687241172795,0.7048468736860342,-0.28746987990265416,1.5175255920297184,753,equal_weight,252,monthly_first_trading_day,2021-01-04,2023-12-29,252,0.0,
+Combined Minimum Variance,0.05595964934164588,0.12788722843373485,0.437570272082654,-0.1563589638534787,1.1766856404050876,753,min_variance,252,monthly_first_trading_day,2021-01-04,2023-12-29,252,0.0,
+Combined Minimum Variance + finVADER,0.05420925065079363,0.12778845648357687,0.42421085708755313,-0.15738147255254442,1.1708669033919603,753,min_variance_finvader_tilt,252,monthly_first_trading_day,2021-01-04,2023-12-29,252,0.0,0.5
